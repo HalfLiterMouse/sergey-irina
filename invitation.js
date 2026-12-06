@@ -3,7 +3,10 @@ const localAsset = (image, asset) => {
   if (asset) image.setAttribute("src", asset);
 };
 
-const guest = [...(new URLSearchParams(location.search).get("guest") ?? "").replace(/\s+/gu, " ").trim()].slice(0, 100).join("");
+const guestParam = new URLSearchParams(location.search).get("guest") ?? "";
+// Some shared links encode an existing %20 escape again.
+const guestName = guestParam.replace(/%(?:25)*20/gu, " ").replace(/\s+/gu, " ").trim();
+const guest = [...guestName].slice(0, 100).join("");
 if (guest) {
   const envelopeGuests = find("#envelope-guests");
   envelopeGuests.textContent = guest;
@@ -52,24 +55,6 @@ for (const [kind, place] of Object.entries(wedding.places)) {
   const route = find(`#${kind}-route`);
   route.href = place.mapUrl || `https://yandex.ru/maps/?text=${encodeURIComponent(place.address)}`;
   route.hidden = !place.address && !place.mapUrl;
-}
-
-const schedule = find(".timetable__block");
-for (const [index, item] of wedding.schedule.entries()) {
-  if (index > 0) {
-    const heart = document.createElement("img");
-    heart.src = "./heart-01.svg";
-    heart.className = "soul-heart timetable__block-line-start";
-    heart.alt = "";
-    schedule.append(heart);
-  }
-  const entry = find("#schedule-item").content.cloneNode(true);
-  entry.querySelector(".timetable__block-name").textContent = item.title;
-  const time = entry.querySelector(".timetable__block-time");
-  time.textContent = item.time;
-  time.hidden = !item.time;
-  entry.querySelector(".timetable__block-descr").textContent = item.description;
-  schedule.append(entry);
 }
 
 const clock = find("#soul-clock");

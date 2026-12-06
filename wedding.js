@@ -24,9 +24,4 @@ const wedding = {
       mapUrl: "https://yandex.ru/maps/-/CXDZ4OZc",
     },
   },
-  schedule: [
-    { time: "", title: "Сбор гостей", description: "Время для тёплых встреч и приветственного бокала." },
-    { time: registrationTime, title: "Церемония", description: "Самый трогательный момент нашего праздника." },
-    { time: banquetTime, title: "Банкет", description: "Праздничный ужин и весёлая программа." },
-  ],
 };
