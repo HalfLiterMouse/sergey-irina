@@ -26,7 +26,7 @@ img { vertical-align: middle; }
 #soul .info-date { padding-bottom: 50px; }
 #soul .welcome_title_text { line-height: 120%; overflow-wrap: anywhere; }
 #soul #places { width: 90%; max-width: 600px; margin-inline: auto; }
-#soul .host-contact { max-width: 24rem; margin: 1rem auto 0; }
+#soul .host-contact { width: 90%; max-width: 24rem; margin: 2rem auto 0; }
 #soul .host-contact a { color: var(--wine); text-decoration: underline; text-underline-offset: .15em; white-space: nowrap; }
 #soul .timetable__block-time[hidden] + .timetable__block-descr { margin-top: 16px; }
 #soul #invitation-heading:focus { outline: none; }
