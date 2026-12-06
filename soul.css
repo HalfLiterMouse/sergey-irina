@@ -1,0 +1,950 @@
+@media screen and (max-width: 1700px) {
+ 
+}
+
+@media screen and (max-width: 1300px) {
+ 
+}
+
+@media screen and (max-width: 800px) {
+
+}
+@font-face {
+  font-family: 'CYGRE-THIN';
+  src:  url(./CYGRE-THIN.ttf);
+       font-style: normal;
+       font-weight: normal;
+}
+
+@font-face {
+  font-family: "WonderScript";
+  font-style: normal;
+  font-weight: 400;
+  src: url("./WonderGardenScript-Regular.woff2") format("woff2");
+}
+#soul {
+    /*--primary-color: #333;
+    --secondary-color: #eee;*/
+    --background-color: #e0e0e0;
+    --header-color: #db0f0f;
+    --text-color: #000000;
+    --main-font: 'CYGRE-THIN', sans-serif; /* Основной шрифт */
+    --beauty-font: 'WonderScript', sans-serif; /* Шрифт для заголовков */
+    --secondary-font: 'Hagin', sans-serif; /* Второй шрифт */
+}
+
+#soul{
+    font-family: var(--main-font);
+    font-size: 24px;
+    line-height: 120%;
+    color: var(--text-color);
+    overflow: hidden;
+}
+#soul .title_text{
+    font-family: var(--main-font);
+        text-transform: uppercase;
+    color: var(--header-color);
+    position: relative;
+    z-index: 10;
+    line-height: 0%;
+    padding-bottom: 20px;
+    padding-top: 150px;
+}
+
+#soul .welcome_title_text{
+        text-transform: uppercase;
+    color: var(--header-color);
+    position: relative;
+    z-index: 10;
+    line-height: 0%;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+#soul .title_text-beauty{
+        line-height: 0%;
+    font-family: var(--beauty-font);
+    color: var(--elements-color2);
+    font-size: 162px;
+    padding-bottom: 80px;
+    z-index: 0;
+    position: relative;
+    
+}
+#soul .header-block-bg-main-pc{
+    display: block;
+}
+#soul .header-block-bg-main{
+    display: none;
+}
+#soul .welcome_title_text-beauty{
+        line-height: 0%;
+    font-family: var(--beauty-font);
+    color: var(--elements-color2);
+    font-size: 142px;
+    font-size: 8em;
+    padding-bottom: 80px;
+    z-index: 0;
+    position: relative;
+}
+ #soul .descr_text{
+    font-family: var(--main-font);
+    font-size: 24px;
+    line-height: 120%;
+    color: var(--text-color);
+}
+ #soul .header{
+        height: 100vh;
+}
+#soul .header-blocks{
+    position: relative;
+    height: 100vh;
+}
+ 
+#soul .header-block-bg-main{
+     width: 100%;
+    z-index: 0;
+    position: absolute;
+    height: 100%;
+    z-index: 0;
+ }
+ #soul .header__img{
+     display: block;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+    transform: translate(0%, -50%);
+ }
+ #soul .header-block-text{
+     position: relative;
+    display: flex
+;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    gap: 15vh;
+    padding: 10vh 0 5vh;
+ }
+ #soul .header-block-top{
+         display: flex
+;
+    flex-direction: column;
+    gap: 0vh;
+ }
+#soul .header-text-simple{
+         font-size: 20px;
+    font-family: var(--main-font);
+    text-transform: uppercase;
+ }
+#soul .header-block-names{
+         font-family: var(--beauty-font);
+    font-size: 172px;
+    line-height: 60%;
+    color: var(--header-color);
+ }
+ #soul #playButton{
+     padding-bottom: 15px;
+    cursor: pointer;
+    width: 15%;
+    margin: auto;
+    max-width: 70px;
+ }
+#soul #music-text{
+     font-size: 16px;
+    text-transform: uppercase;
+ }
+ #soul #music-block{
+     padding: 50px 0;
+ }
+ #soul #welcome-text{
+    width: 90%;
+    margin: auto;
+    max-width: 600px;
+    text-align: center;
+ }
+#soul #plan, #soul .dresscode_descr_text, #soul #details-container, #soul .rsvp__container, #soul .opros-inside, #soul #clockdiv{
+     width: 90%;
+    margin: auto;
+    max-width: 600px;
+ }
+#soul #timetable__block-stroke{
+         width: 90%;
+    margin: auto;
+ }
+ #soul .timetable__block-time{
+     text-transform: uppercase;
+    font-size: 24px;
+    padding: 30px 0;
+ }
+ #soul .timetable__block-name{
+     text-transform: uppercase;
+    font-size: 24px;
+ }
+ #soul .timetable__block-line-start{
+     width: 7%;
+    margin: auto;
+    max-width: 50px;
+    padding: 40px 0;
+ }
+  #soul  .separator-image, #soul  .separate-block-mid{
+     width: 7%;
+    margin: auto;
+    max-width: 40px;
+    padding: 40px 0;
+ }
+ #soul .details__text{
+         margin: 0;
+ }
+  #soul .timetable__block-shadowBlock{
+         height: 8px;
+    background: var(--background-color);
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    z-index: 0;
+ }
+   #soul .timetable__block-name{
+     position: relative;
+    z-index: 3;
+    display: inline-block;
+    display: inline-block;
+    padding: 0 20px;
+    min-width: 200px;
+ }
+   #soul .timetable__block-title{
+     position: relative;
+    display: inline-block;
+    margin: auto;
+ }
+ #soul .dresscode__colors, #soul .dresscode__colors-men{
+         display: flex
+;
+    justify-content: center;
+    gap: 10px;
+    padding: 0px 0;
+ }
+ #soul  .timer__number::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    background-image: url(./heart-01.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    z-index: -1;
+}
+ #soul .counter{
+        border: 1px solid var(--header-color);
+    width: 90%;
+    margin: 30px auto;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 80px auto;
+
+}
+ #soul clockdiv{
+    display: flex
+;
+    gap: 20px;
+    justify-content: center;
+}
+ #soul .timer__number {
+    position: relative;
+    z-index: 1;
+    width: 60px;
+    height: 60px;
+    line-height: 55px;
+    color: var(--background-color);
+    font-family: var(--beauty-font);
+    font-size: 24px;
+}
+ #soul #clockdiv {
+    display: flex
+;
+    gap: 20px;
+    justify-content: center;
+}
+#soul  .timer-title{
+        line-height: 100%;
+    padding: 0;
+}
+#soul  .timer{
+    padding: 50px 15px;
+}
+ #soul .timer__number{
+        font-family: var(--main-font);
+    color: white;
+    font-size: 20px;
+}
+#soul #question{
+      display: flex
+;
+    text-align: left;
+    flex-direction: column;
+    width: 90%;
+    margin: auto;
+}
+#soul .question__label {
+    display: flex
+;
+    align-items: center;
+    gap: 5px;
+}
+#soul .question__string{
+    margin-bottom: 10px;
+}
+#soul .question__label{
+        margin-bottom: 0px;
+}
+#soul  .question__unvisible {
+    display: none;
+}
+#soul .question__visible-radio {
+    position: relative;
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+   
+    vertical-align: middle;
+    box-sizing: border-box;
+    border: 1px solid var(--text-color);
+    border-radius: 50%;
+}
+#soul .question__unvisible:checked + .question__visible-radio::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 12px;
+    height: 12px;
+    background-color: var(--header-color);
+    border-radius: 50%;
+}
+#soul .question__visible-checkbox {
+    position: relative;
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+   
+    vertical-align: middle;
+    box-sizing: border-box;
+    border: 1px solid var(--text-color);
+}
+#soul .question__unvisible:checked + .question__visible-checkbox::before {
+    content: "✔";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 12px;
+    color: var(--header-color);
+}
+#soul .question__string input[type="text"]{
+    border: 0;
+  background-color: white;
+    border-bottom: 1px solid var(--text-color);
+    border-radius: 0;
+    font-size: 14px;
+    text-transform: uppercase;
+    padding: 5px 0 !important;
+}
+#soul .rsvp__button{
+   background: white;
+    text-transform: uppercase;
+    font-size: 18px;
+    line-height: 100%;
+    color: var(--background-color);
+    padding: 15px 20px 10px;
+    min-width: 200px;
+    margin: 10px 0;
+    width: 100%;
+    border: 1px solid var(--header-color);
+    color: var(--text-color);
+}
+#soul  #rsvp .rsvp__button{
+     color: var(--header-color);
+    background: var(--background-color);
+    min-width: calc(50% - 5px);
+    padding: 15px 0px 10px;
+}
+#soul .rsvp__buttons{
+    display: flex
+;
+    gap: 10px;
+    flex-direction: row;
+}
+#sou .footer {
+    padding-bottom: 50px;
+}
+#soul .names-footer{
+    font-family: var(--beauty-font);
+    font-size: 102px;
+    color: var(--header-color);
+    line-height: 100%;
+}
+#soul .calendar-header{
+     line-height: 100%;
+    font-family: var(--beauty-font);
+    color: var(--header-color);
+    font-size: 122px;
+    padding-bottom: 0px;
+    padding-top: 30px;
+}
+#soul .calendar-days{
+      display: flex
+;
+    margin: auto;
+    text-align: center;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+#soul .calendar-days span{
+         padding: 15px;
+    height: 50px;
+    border: 1px solid grey;
+    border-radius: 10px;
+    font-size: 24px;
+    line-height: 100%;
+}
+#soul span.wedding-day{
+    color: var(--text-color);
+    background: url(./empty-heart.svg) center center no-repeat;
+    background-position: center center;
+    border: 0px;
+    padding: 25px;
+    height: auto;
+}
+#soul .info-place__text{
+   margin: 5px;
+}
+#soul #registration-time, #soul #banquet-time{
+    text-transform: uppercase;
+    color: var(--header-color);
+    font-size: 24px;
+    padding-top: 15px;
+}
+#soul .info-date__img{
+    width: 90%;
+    margin: auto;
+    max-width: 350px;
+    padding: 30px 0 15px;
+}
+#soul #places button{
+    width: 90%;
+    max-width: 350px;
+}
+#soul .footer {
+    padding-bottom: 40px;
+}
+#soul #places {
+    padding-bottom: 70px;
+}
+#soul .timer__block-inside{
+    display: flex
+;
+    flex-direction: column;
+    align-items: center;
+}
+#soul  .question__text-mini{
+    font-size: 16px;
+}
+#soul   .dresscode__color{
+        max-width: 80px;
+    max-height: 80px;
+}
+#soul .menu__button{
+    display: none;
+
+}
+#soul .sp-scroll-up{
+      display: none;
+}
+#soul  .header-block-bg-main-pc{
+    width: 100%;
+    z-index: 0;
+    position: absolute;
+    height: 100%;
+    z-index: -10;
+}
+#soul .header__img-pc{
+    display: block;
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+    transform: translate(-50%, 0%);
+    max-width: 800px;
+}
+#soul .header-block-names{
+        display: flex
+;
+    justify-content: center;
+}
+#soul .menu_site{
+    display: none;
+}
+#soul #registration-title{
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    padding-top: 40px;
+}
+#soul #banquet-title{
+    text-transform: uppercase;
+    padding-bottom: 10px;
+}
+@media screen and (max-width: 1700px) {
+ 
+}
+
+@media screen and (max-width: 1300px) {
+ 
+}
+
+@media screen and (max-width: 800px) {
+#soul{
+    font-family: var(--main-font);
+    font-size: 16px;
+    line-height: 120%;
+    color: var(--text-color);
+}
+#soul .title_text{
+    font-family: var(--main-font);
+        text-transform: uppercase;
+    color: var(--header-color);
+    position: relative;
+    z-index: 10;
+    line-height: 0%;
+    padding-top: 80px;
+    padding-bottom: 20px;
+}
+#soul  .details__header, #soul .dresscode_title_text{
+    padding-top: 120px;
+}
+#soul .welcome_title_text{
+        text-transform: uppercase;
+    color: var(--header-color);
+    position: relative;
+    z-index: 10;
+    line-height: 0%;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+#soul .title_text-beauty{
+        line-height: 0%;
+    font-family: var(--beauty-font);
+    color: var(--elements-color2);
+    font-size: 162px;
+    padding-bottom: 80px;
+    z-index: 0;
+    position: relative;
+    
+}
+#soul .welcome_title_text-beauty{
+        line-height: 0%;
+    font-family: var(--beauty-font);
+    color: var(--elements-color2);
+    font-size: 142px;
+    font-size: 8em;
+    padding-bottom: 80px;
+    z-index: 0;
+    position: relative;
+}
+ #soul .descr_text{
+    font-family: var(--main-font);
+    font-size: 18px;
+    line-height: 120%;
+    color: var(--text-color);
+}
+#soul  .timer-title{
+        line-height: 100%;
+    padding: 0;
+}
+#soul .header-block-bg-main-pc{
+    display: none;
+}
+#soul .header-block-bg-main{
+    display: block;
+}
+#soul .header-block-names{
+        display: flex
+;
+    justify-content: center;
+        flex-direction: column;
+}
+ #soul .header-block-top{
+         display: flex
+;
+    flex-direction: column;
+    gap: 5vh;
+ }
+  #soul .header-block-text{
+     position: relative;
+    display: flex
+;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    gap: 15vh;
+    padding: 15vh 0 1vh;
+ }
+}
+
+@media screen and (max-width: 400px) {
+#soul .header-block-text {
+    position: relative;
+    display: flex
+;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    gap: 15vh;
+    padding: 10vh 0 5vh;
+}
+#soul .header-block-names {
+    font-family: var(--beauty-font);
+    font-size: 132px;
+    line-height: 50%;
+    color: var(--header-color);
+}
+    
+}
+#soul #linkblock_btn button{
+    min-width: 200px;
+    width: 80%;
+    margin: auto;
+}
+#soul #linkblock_descr{
+        width: 90%;
+    max-width: 600px;
+    margin: auto;
+    padding-bottom: 30px;
+}
+#soul #linkblock_title{
+    line-height: 100%;
+}
+@media screen and (max-width: 800px) {
+  #soul     #dresscode_woman .dresscode_title_text, #soul     #dresscode_woman .dresscode_title_text,   #soul  #dresscode_man .dresscode_title_text {
+        margin-bottom: 0px;
+        padding-top: 50px;
+        font-size: 32px;
+    }
+  #soul  #linkblock_btn button{
+    min-width: 200px;
+    width: 80%;
+    margin: auto;
+}
+#soul #linkblock_descr{
+        width: 90%;
+    max-width: 600px;
+    margin: auto;
+    padding-bottom: 30px;
+}
+#soul #linkblock_title{
+    line-height: 100%;
+}
+}
+
+/* Стили для галереи Dress Code */
+#soul .gallery-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px; /* Ограничение ширины */
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#soul .gallery-track {
+    display: flex;
+    gap: 15px; /* Расстояние между фото */
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px 0;
+    width: 90%;
+    
+    /* Скрытие скроллбара для красоты */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE and Edge */
+}
+
+#soul .gallery-track::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+#soul .gallery-item {
+    flex: 0 0 auto;
+    /* Высота картинок. На мобильных можно меньше, на ПК больше */
+    height: 400px; 
+    width: auto;
+    border-radius: 4px; /* Легкое скругление, если нужно */
+    transition: transform 0.3s ease;
+}
+
+#soul .gallery-item:hover {
+    transform: scale(1.02);
+}
+
+/* Кнопки навигации */
+#soul .gallery-btn {
+    background: transparent;
+    border: none;
+    color: var(--header-color); /* Ваш красный цвет */
+    font-size: 40px;
+    cursor: pointer;
+    padding: 0 10px;
+    z-index: 10;
+    transition: opacity 0.3s, transform 0.2s;
+    font-family: var(--main-font); /* Основной шрифт */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+#soul .gallery-btn:hover {
+    opacity: 0.7;
+    transform: scale(1.1);
+}
+
+#soul .gallery-btn:active {
+    transform: scale(0.9);
+}
+
+/* Адаптивность */
+@media screen and (max-width: 800px) {
+    #soul .gallery-item {
+        height: 300px; /* Уменьшаем высоту на планшетах */
+    }
+    #soul .gallery-btn {
+        font-size: 30px;
+        padding: 0 5px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    #soul .gallery-container {
+        width: 100%;
+    }
+    #soul .gallery-track {
+        width: 100%;
+        padding: 0 15px; /* Отступы по краям */
+    }
+    #soul .gallery-item {
+        height: 250px; /* Уменьшаем высоту на телефонах */
+    }
+    /* На мобильных часто удобнее свайпать пальцем, стрелки можно скрыть или оставить маленькими */
+    #soul .gallery-btn {
+      /*  display: none;  Скрываем стрелки на телефонах, там работает свайп */
+    }
+}
+
+
+/* SOUL / шаблон v2. Дописать в КОНЕЦ существующего soul.css. */
+#soul [hidden] { display: none !important; }
+#soul .header-block-names {
+  --soul-name-size: clamp(148px, 32vw, 180px);
+  width: 80%;
+  margin: 0 auto;
+  max-width: none;
+  align-items: center;
+  justify-content: center;
+  gap: 0 28px;
+}
+#soul .header-block-names .header-text-beauty {
+  font-family: var(--beauty-font);
+  font-size: var(--soul-name-size);
+  line-height: .8;
+  margin: 0;
+  white-space: nowrap;
+  width: auto;
+}
+#soul .soul-name-value { display: inline-block; }
+@media (max-width: 800px) {
+  #soul .header-block-names { gap: 0; }
+}
+#soul #backgroundAudio { display: none; }
+#soul button#playButton {
+  display: block;
+  width: 60px;
+  max-width: 60px;
+  margin: 0 auto 15px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  cursor: pointer;
+}
+#soul #playButton img { display: block; width: 100%; height: auto; }
+#soul #playButton:disabled { opacity: .4; cursor: not-allowed; }
+#soul #playButton:focus-visible { outline: 2px solid var(--header-color); outline-offset: 5px; }
+#soul .soul-route,
+#soul .soul-link-button,
+#soul .dresscode-pinterest__link {
+  display: block;
+  box-sizing: border-box;
+  width: 90%;
+  max-width: 350px;
+  margin: 18px auto;
+  text-decoration: none;
+  text-align: center;
+}
+#soul .info-date__background { display: block; width: 100%; height: auto; border-radius: 4px; }
+#soul .soul-heart {
+  display: block;
+  width: 34px;
+  height: 32px;
+  margin: 24px auto;
+}
+#soul .soul-heart.timetable__block-line-start { width: 25px; height: 25px; padding: 0; }
+#soul .soul-detail-text { margin: 20px auto; }
+#soul .dresscode_descr_text { width: 90%; max-width: 750px; margin: 20px auto; }
+#soul .dresscode__colors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  max-width: 600px;
+  gap: 10px;
+  margin: 20px auto;
+}
+#soul .dresscode__colors .dresscode__color {
+  display: block;
+  flex: 0 0 clamp(28px, 14vw, 64px);
+  width: clamp(28px, 14vw, 64px);
+  height: clamp(28px, 14vw, 64px);
+  border-radius: 50%;
+}
+#soul .dresscode-media { width: 100%; margin: 20px auto; }
+#soul .wc-dress-gallery { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; max-width: 900px; margin: 20px auto 42px; }
+#soul .wc-dress-gallery__track { display: flex; gap: 15px; width: 90%; min-width: 0; padding: 10px 0; overflow-x: auto; scroll-behavior: smooth; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+#soul .wc-dress-gallery__track::-webkit-scrollbar { display: none; }
+#soul .wc-dress-gallery__image { display: block; flex: 0 0 auto; width: auto; height: 400px; max-width: none; border-radius: 4px; object-fit: contain; scroll-snap-align: center; }
+#soul .wc-dress-gallery.is-single { margin-bottom: 20px; }
+#soul .wc-dress-gallery.is-single .wc-dress-gallery__track { justify-content: center; width: 90%; overflow: visible; }
+#soul .wc-dress-gallery.is-single .wc-dress-gallery__image { flex: 0 1 auto; width: auto; height: auto; max-width: 100%; max-height: 520px; }
+#soul button.wc-dress-gallery__arrow {
+  appearance: none !important;
+  position: static !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 10px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--header-color) !important;
+  font: 400 38px/1 var(--main-font) !important;
+  box-shadow: none !important;
+  cursor: pointer;
+}
+#soul .wc-dress-gallery__hint { display: none; position: absolute; right: 15px; bottom: -25px; width: 35px; pointer-events: none; }
+#soul .wc-dress-gallery__hint-icon { width: 35px; height: auto; opacity: .8; animation: soul-swipe 2s ease-in-out infinite; }
+#soul .wc-dress-gallery.is-single .wc-dress-gallery__arrow,
+#soul .wc-dress-gallery.is-single .wc-dress-gallery__hint { display: none !important; }
+@keyframes soul-swipe { 0%, 100% { transform: translateX(-12px); } 50% { transform: translateX(12px); } }
+@media (max-width: 800px) {
+  #soul button.wc-dress-gallery__arrow { display: none !important; }
+  #soul .wc-dress-gallery__track { width: 100%; padding: 10px 15px; box-sizing: border-box; }
+  #soul .wc-dress-gallery__image { height: 350px; }
+  #soul .wc-dress-gallery__hint { display: block; }
+}
+#soul .questions-intro__rsvp-date { font-weight: 700; font-size: 1.08em; }
+#soul .question__item { min-width: 0; margin: 18px 0; padding: 0; border: 0; }
+#soul .question__label-input,
+#soul .soul-field-label { display: block; margin-bottom: 10px; color: var(--text-color); font: 500 18px/1.5 var(--main-font); }
+#soul .question__item legend { float: none; width: auto; padding: 0;     margin-bottom: 0;}
+#soul .question__item .question__input,
+#soul #rsvp-form .rsvp__input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+     border: 0;
+    background-color: white;
+    border-bottom: 1px solid var(--text-color);
+    border-radius: 0;
+    font-size: 14px;
+    text-transform: uppercase;
+    padding: 5px 0 !important;
+}
+#soul .question__item textarea { min-height: 100px; resize: vertical; }
+#soul .question__label { position: relative; margin: 10px 0; cursor: pointer; }
+#soul .question__label .question__unvisible { display: block !important; position: absolute; width: 1px; height: 1px; opacity: 0; }
+#soul .question__unvisible:focus-visible + span { outline: 2px solid var(--header-color); outline-offset: 3px; }
+#soul .question__visible-radio,
+#soul .question__visible-checkbox { flex-shrink: 0; }
+#soul .rsvp__form { width: 90%; max-width: 650px; margin: auto; text-align: left; }
+#soul .soul-status { font-size: 15px; line-height: 1.5; margin: 16px auto; width: 90%; }
+#soul .soul-status:empty { display: none; }
+#soul .linkblock__item { margin: 30px auto 70px; }
+#soul .soul-link-title { line-height: 1.25; padding-top: 30px; padding-bottom: 20px; }
+#soul .soul-link-description { width: 90%; max-width: 650px; margin: auto; }
+#soul #soul-clock { display: flex; justify-content: center; flex-wrap: wrap; gap: clamp(8px, 3vw, 20px); padding: 0 8px 25px; }
+
+#soul .soul-couple-section { width: 88%; max-width: 520px; margin: 80px auto 65px; }
+#soul .soul-couple-frame { margin: 0; padding: 14px 14px;  border-radius: 4px;  }
+#soul #couple-photo { display: block; width: 100%; height: auto; max-height: 680px; object-fit: contain; }
+#soul .soul-couple-frame figcaption { padding: 1px 0; }
+#soul .soul-couple-frame .soul-heart { width: 24px; height: 23px; margin: 16px auto; }
+@media (prefers-reduced-motion: reduce) {
+  #soul .wc-dress-gallery__hint-icon { animation: none; }
+  #soul .wc-dress-gallery__track { scroll-behavior: auto; }
+}
+#soul.soul-place-photos-grayscale #registration-photo,
+#soul.soul-place-photos-grayscale #banquet-photo { filter: grayscale(1); }
+
+/* SOUL — добавить один раз в самый конец текущего soul.css. */
+
+/* Один и тот же inline-SVG окрашивается общей переменной шаблона. */
+#soul .soul-heart path,
+#soul .soul-timer-heart path {
+  fill: var(--header-color);
+}
+
+/* Отключаем старое сердце-картинку в псевдоэлементе таймера. */
+#soul #soul-clock .timer__number::before {
+  content: none;
+}
+
+#soul #soul-clock .timer__number > span {
+  position: relative;
+  z-index: 1;
+}
+
+#soul .soul-timer-heart {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#soul .question__input::placeholder,
+#soul .rsvp__input::placeholder {
+  color: #000;
+  font-weight: 600;
+  opacity: 1;
+}
+#soul .sp-scroll-up{
+  display: none !important;
+}

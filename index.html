@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#db0f0f">
+  <meta name="description" content="Сергей и Ирина приглашают на свадьбу.">
+  <meta property="og:title" content="Сергей и Ирина приглашают на свадьбу">
+  <meta property="og:image" content="https://halflitermouse.github.io/sergey-irina/header-main-pc-01.png">
+  <link rel="preload" href="./CYGRE-THIN.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="./WonderGardenScript-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./soul.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./wedding.js"></script>
+  <script defer src="./invitation.js"></script>
+  <title>Сергей и Ирина приглашают на свадьбу</title>
+</head>
+<body>
+  <div id="soul" class="soul-place-photos-grayscale">
+    <div id="intro-env-big" role="dialog" aria-modal="true" aria-label="Свадебное приглашение" hidden>
+      <div class="env-flap left"></div>
+      <div class="env-flap right"></div>
+      <div class="env-flap bottom"></div>
+      <div class="env-flap top"></div>
+      <div class="env-text top-text">Вы приглашены<span class="env-text-accent">на свадьбу</span></div>
+      <div class="env-text bottom-text">
+        <span class="env-guests" id="envelope-guests" hidden></span>
+        В особенный для нас день мы очень хотим,<br>чтобы вы были рядом!
+      </div>
+      <button class="env-seal-wrapper" id="env-seal" type="button" aria-label="Открыть">
+        <img src="./intro-wax.png" class="env-seal-img" alt="">
+      </button>
+    </div>
+
+    <main class="App" id="invitation">
+      <section class="header" id="home" aria-label="Сергей и Ирина приглашают на свадьбу">
+        <div class="header-blocks">
+          <div class="header-block-bg-main"><img src="./header-main-01.png" alt="Руки с обручальным кольцом" class="header__img" data-hero="mobile"></div>
+          <div class="header-block-bg-main-pc"><img src="./header-main-pc-01.png" alt="Руки с обручальным кольцом" class="header__img-pc" data-hero="desktop"></div>
+          <div class="header-block-text">
+            <div class="header-block-top">
+              <p class="header-text-simple" id="invitation-heading" tabindex="-1" data-appear>Приглашение на свадьбу</p>
+              <div class="header-block-names" data-appear>
+                <p class="header-text-beauty" id="groom"><span class="soul-name-value">Сергей и</span></p>
+                <p class="header-text-beauty" id="bride"><span class="soul-name-value">Ирина</span></p>
+              </div>
+            </div>
+            <div class="header-block-bottom"><p class="header-text-simple date-welcome" data-appear>5 февраля 2027 г.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-date" aria-labelledby="greeting">
+        <div class="block-img-frame">
+          <div class="info-invitation">
+            <div class="info-invitation-block-text">
+              <h2 class="welcome_title_text" id="greeting">Дорогие гости!</h2>
+              <p id="welcome-text" class="descr_text welcome_descr_text">Один день в этом году будет для нас особенным, и мы хотим разделить его с вами.<br><br>Ждём вас на празднике по случаю нашей свадьбы.</p>
+            </div>
+            <div class="calendar-header"></div>
+            <div class="date-calendar" data-appear><div class="calendar-days"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="places info-date__place" id="places">
+        <h2 class="title_text">Ждём вас</h2><p class="title_text-beauty" aria-hidden="true">Ждём вас</p>
+        <div id="place-one">
+          <div class="place-right">
+            <p class="info-place__text" id="registration-title" data-appear>Торжественная регистрация</p>
+            <div class="descr_text registration_descr_text" id="registration-place">
+              <p class="info-place__text" id="registration-name"></p>
+              <p class="info-place__text" id="registration-address"></p>
+              <p class="info-place__text-beauty" id="registration-time"></p>
+            </div>
+            <figure class="info-date__img" id="registration-photo-wrap">
+              <img id="registration-photo" class="info-date__background" width="350" height="240" loading="lazy" alt="">
+            </figure>
+            <a id="registration-route" class="rsvp__button soul-route" target="_blank" rel="noopener noreferrer">Маршрут</a>
+          </div>
+          <div class="separate-block-mid"><img class="soul-heart" src="./heart-01.svg" alt=""></div>
+        </div>
+        <div id="place-two">
+          <div class="place-right">
+            <p class="info-place__text" id="banquet-title">Праздничный банкет</p>
+            <div class="descr_text banquet_descr_text" id="banquet-place">
+              <p class="info-place__text" id="banquet-name"></p>
+              <p class="info-place__text" id="banquet-address"></p>
+              <p class="info-place__text-beauty" id="banquet-time"></p>
+            </div>
+            <figure class="info-date__img" id="banquet-photo-wrap"><img id="banquet-photo" class="info-date__background" width="960" height="1280" loading="lazy" alt=""></figure>
+            <a id="banquet-route" class="rsvp__button soul-route" target="_blank" rel="noopener noreferrer">Маршрут</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="plan" class="timetable">
+        <div class="plan__place">
+          <div class="title__plan" data-appear><h2 class="title_text timetable_title_text">План дня</h2><p class="title_text-beauty" aria-hidden="true">План дня</p></div>
+          <div class="timetable__block" data-appear></div>
+        </div>
+      </section>
+      <template id="schedule-item">
+        <div class="timetable__block-stroke">
+          <div class="timetable__block-last">
+            <div class="timetable__block-title"><div class="timetable__block-name"></div><div class="timetable__block-shadowBlock"></div></div>
+            <div class="timetable__block-time"></div><div class="timetable__block-descr"></div>
+          </div>
+        </div>
+      </template>
+
+      <section class="counter" id="soul-timer" aria-labelledby="soul-timer-title">
+        <div class="timer">
+          <p id="soul-timer-title" class="timer-title title_text">До свадьбы осталось</p>
+          <div id="soul-clock" class="timer__bloks" role="timer"></div>
+        </div>
+      </section>
+      <template id="timer-item">
+        <div class="timer__block-info"><div class="timer__block-inside">
+          <div class="timer__block timer__number"><img class="soul-timer-heart" src="./heart-01.svg" alt=""><span class="timer-value">00</span></div>
+          <div class="timer__text"></div>
+        </div></div>
+      </template>
+
+      <section class="soul-couple-section" id="couple-photo-section">
+        <figure class="soul-couple-frame" data-appear><img id="couple-photo" width="600" height="800" loading="lazy" alt="Сергей и Ирина на лодке на фоне заката"></figure>
+      </section>
+      <footer class="footer"><div class="footer__container">
+        <p class="footer__text" data-appear>До скорой встречи!</p>
+        <div class="names-footer" id="groom-bride-footer" data-appear>Сергей и Ирина</div>
+      </div></footer>
+    </main>
+  </div>
+</body>
+</html>
