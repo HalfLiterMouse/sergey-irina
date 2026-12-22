@@ -21,7 +21,7 @@ const wedding = {
       address: "Санкт-Петербург, улица Академика Павлова, 11А",
       time: banquetTime,
       photo: "./house-on-water.png",
-      mapUrl: "https://yandex.ru/maps/-/CXDZ4OZc",
+      mapUrl: "https://yandex.ru/maps/?rtext=~59.978276,30.308409",
     },
   },
 };
